@@ -1,93 +1,196 @@
 # Hi, I'm Priyanka Chaudhary 👋
 
-**Data Analyst** · Delhi NCR, India  
-I find patterns in messy data and turn them into decisions that make business sense.
+### Data Analyst | Python • SQL • Power BI
+
+I work with data that isn't always clean, obvious, or telling the
+right story at first glance.
+
+My approach is simple:
+
+**Don't just ask what the number is. Ask why it is that number.**
+
+That habit started with my M.Sc. in Physics, where I learned to trace
+a result back to its source before trusting it. I now bring the same
+approach to data analysis.
 
 ---
-## About Me
 
-I completed a Data Analyst Internship at AtliQ Technologies (Mar–Apr 2026),
-where I worked on HR analytics, supply chain normalization, report automation,
-and telecom KPI analysis across real business datasets.
+## What I Do
 
-Alongside this, I've built 5 end-to-end personal projects spanning e-commerce,
-retail, hospitality, and hardware sales domains — each starting from a business
-question and ending with a dashboard or actionable insight.
+I work across the full analysis process:
 
-📌 **Open to full-time Data Analyst / Business Analyst roles** · Delhi NCR · Open to remote
+- Cleaning and validating messy datasets
+- Exploring patterns and unusual behaviour
+- Writing SQL to investigate business questions
+- Building Power BI dashboards and data models
+- Using Python for analysis, statistical testing and automation
+- Turning findings into business recommendations
+
+I care more about answering the right question than producing
+another dashboard.
+
+---
+
+## My Transition Into Analytics
+
+My background in Physics and Mathematics shaped how I approach problems — break them down, test assumptions, and understand what the result actually means.
+
+I found the same problem-solving mindset in data analytics. I started building hands-on skills in Python, SQL, Power BI, and Excel, working on business problems across insurance, supply chain, telecom, e-commerce, and food delivery.
+
+Today, I focus on asking the right question first, validating the data, and then turning the numbers into something useful for a business.
 
 ---
 
 ## Experience
 
-**Data Analyst Intern — AtliQ Technologies (Virtual)**
-*Mar 2026 – Apr 2026 · Remote*
-`Power BI` `Python` `SQL` `Excel` `Power Query` `DAX`
+### Data Analyst Intern — AtliQ Technologies
+**May 2026 – July 2026 | Virtual**
 
-- Cleaned **6,300+ row HR attendance dataset** in Power Query — removed 64 duplicates, standardized date formats, fixed 32 employee IDs, and mapped 7 status codes
-- Built DAX measures to answer 4 ad-hoc business questions — identified **10.58% WFH rate** in May and flagged 14 employees exceeding WFH threshold
-- Normalized a **57,000-row supply chain dataset** into a 4-table star schema (1 fact + 3 dimension tables) using Python (Pandas)
-- Conducted variance analysis across **35 customers** comparing benchmark vs actual quantities — identified top outlier with **8,398 unit gap**
-- Debugged 9 SQL queries on MySQL covering JOINs, CTEs, CASE statements, and window functions
-- Automated weekly network status report using Python — transformed 2 raw CSVs into a pivot summary for 10 cities, eliminating manual reporting effort
-- Analyzed Wavecon Telecom's **5G launch impact** on revenue, ARPU, TAU, and TUsU — delivered 8-slide insights presentation with business recommendations
----
+Worked with business datasets across insurance, supply chain,
+telecom, HR and social media.
 
-## Tech Stack
+Some of the problems I worked on:
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- Built a Power BI dashboard analysing ₹989M revenue across 27K
+  customers and identified a 40% Delhi NCR concentration risk.
+- Normalized a 57K-row supply chain dataset into a 4-table
+  star schema using Python/Pandas.
+- Used variance analysis to identify an 8,398-unit delivery gap.
+- Analysed social media performance using SQL CTEs and window
+  functions.
+- Built a Python ETL pipeline to load and validate monthly
+  city-wise revenue data into MySQL.
+- Automated recurring network reporting for 10 cities using Python.
 
 ---
 
-## Featured Projects
+## Selected Investigations
 
-### 🔗 [Supply Chain Delay Analysis](https://github.com/priyanka-insights/supply-chain-analysis)
-> End-to-end analysis of delivery delays in Brazilian e-commerce (Olist dataset · 96K+ orders)
+### 🚚 Supply Chain Delay Analysis
 
-- **Problem:** Which states, seasons & seller regions are driving delays — and what's the financial impact?
-- **Key Finding:** AL state has 21.4% delay rate (3× national avg) · Festive season delays jump 6.2% → 10.3%
-- **Tools:** Python · MySQL · Power BI (DAX scenario modelling) · Excel
-- **SQL:** 7 queries including window functions (LAG, cumulative sums, CTEs)
+**Question:** Where are delivery delays actually coming from,
+and how serious is the financial exposure?
 
----
+- Analysed 96K+ Brazilian e-commerce orders
+- Estimated a 6.77% delay rate
+- Modelled R$115K in potential penalty exposure
+- Used Chi-square testing to investigate seasonal delay patterns
+- Found delay rates rising to 10.27% during Nov–Dec
+- Compared review scores by delay severity
 
-### 🔗 [Retail Customer Behaviour Analysis](https://github.com/priyanka-insights/retail-customer-behaviour-analysis)
-> Revenue optimization & customer segmentation (3,900 transactions · 18 attributes)
-
-- **Problem:** Are discounts and subscriptions actually working? Which customers drive revenue?
-- **Key Finding:** Discounts REDUCE average order value by $0.85 · 51+ age group = 38% of revenue
-- **Tools:** Python · MySQL (12 queries) · Power BI · Excel executive report
+**Tools:** Python • MySQL • Power BI
 
 ---
 
-### 🔗 [Hotel Revenue Leakage Analysis](https://github.com/priyanka-insights/hotel-revenue-analysis)
-> Revenue leakage & booking performance for AtliQ Hotels (1.34L bookings · 25 properties · 4 cities)
+### 🍔 QuickBite — Crisis Recovery Analysis
 
-- **Problem:** Revenue targets being missed quarter after quarter — where is the money going?
-- **Key Finding:** ₹29.87 Cr lost to cancellations · 25% cancellation rate uniform across all platforms
-- **Tools:** Python · Pandas · Matplotlib · Seaborn
+**Question:** How much did the crisis actually cost, and did the
+business recover operationally?
+
+- Compared pre-crisis and crisis-phase revenue
+- Estimated ₹94.36 lakh revenue loss
+- Tracked SLA breach behaviour through the recovery period
+- Built customer RFM segmentation
+- Identified At-Risk and Champion customer groups
+
+**Tools:** MySQL • Power BI • Python
 
 ---
 
-## More Projects
+### 🛒 E-commerce Funnel & Retention Analysis
 
-| Project | Focus | Tools | Scale |
-|---|---|---|---|
-| [AtliQ Market & Product Performance](https://github.com/priyanka-insights/atliq-market-product-performance-analysis) | Global sales, product profitability & market ranking | MySQL · Power BI | 1.4M records · $3.5B revenue |
-| [Excel Sales & Finance Analytics](https://github.com/priyanka-insights/Excel-Sales_Analysis) | Customer performance, market vs target, P&L by year/market | Excel · Power Query · Power Pivot · DAX | AtliQ Hardware dataset |
+**Question:** Where are users dropping out, and which customers
+actually come back?
+
+- Sampled 75K users from a 3.02M-user dataset
+- Processed 1.06M events
+- Found 89% of drop-off happening before cart
+- Built weekly cohort retention analysis
+- Found Week-1 retention falling to 18%
+- Compared category-level conversion behaviour
+
+**Tools:** Python • Power BI
+
+---
+
+### 💳 FinServe Capital — NBFC Collections Analytics
+
+**Question:** Which accounts need attention before overdue exposure
+becomes a larger collections problem?
+
+- Analysed loan and payment data
+- Built portfolio monitoring logic
+- Used SQL to investigate collection behaviour
+- Built Power BI reporting for risk and recovery monitoring
+
+**Tools:** Excel • MySQL • Power BI
+
+---
+
+## How I Work
+
+I usually follow this sequence:
+
+**Business Question**
+↓
+**Data Audit**
+↓
+**Cleaning & Validation**
+↓
+**Exploration**
+↓
+**Analysis / Statistical Testing**
+↓
+**Dashboard or Reporting**
+↓
+**Business Recommendation**
+
+The part I enjoy most is usually somewhere in the middle —
+when the first result doesn't make sense and I have to find out why.
+
+---
+
+## Tools I Use
+
+**Analysis**
+Python • Pandas • NumPy • SciPy
+
+**Querying**
+SQL • MySQL
+
+**BI & Reporting**
+Power BI • DAX • Power Query • Excel
+
+**Methods**
+EDA • Data Validation • Variance Analysis
+• Hypothesis Testing • RFM • Cohort Analysis
+• Funnel Analysis • KPI Development
+
+---
+
+## A Few Things You'll Find Here
+
+📊 Business-focused analysis rather than only visualisation
+
+🔎 Data validation and investigation of unexpected results
+
+🧮 SQL queries that answer specific business questions
+
+🐍 Python notebooks and analysis pipelines
+
+📈 Power BI dashboards with business context
+
+📝 Project READMEs explaining the problem, method and findings
 
 ---
 
 ## Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanka-chaudhary775/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://codebasics.io/portfolio/Priyanka-Chaudhary)
+I'm currently open to full-time Data Analyst and Business
+Intelligence opportunities.
 
-> 💬 Open to full-time opportunities, project collaborations, and feedback. Feel free to reach out!
+📍 Delhi NCR / India  
+🌐 Open to remote opportunities
+
+[LinkedIn](https://www.linkedin.com/in/priyanka-chaudhary775/)  
+[Portfolio](https://codebasics.io/portfolio/Priyanka-Chaudhary)
